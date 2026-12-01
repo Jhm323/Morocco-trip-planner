@@ -1,0 +1,17 @@
+.todo-group__title {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.todo-group__count {
+  color: var(--color-muted);
+  font-weight: 500;
+}
+
+.todo-group__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

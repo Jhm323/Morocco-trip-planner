@@ -1,0 +1,30 @@
+import type { NamedPoint } from "./geo";
+
+// Approximate spots for seeded ideas, keyed by idea id. User-added ideas show under their region instead.
+export const IDEA_LOCATIONS: Record<string, NamedPoint> = {
+  "i-balloon": { name: "Palmeraie, Marrakech", coords: [31.67, -7.96] },
+  "i-camel": { name: "Agafay Desert", coords: [31.44, -8.2] },
+  "i-takerkoust": { name: "Lake Lalla Takerkoust", coords: [31.36, -8.13] },
+  "i-cooking-mkch": { name: "Marrakech medina", coords: [31.631, -7.987] },
+  "i-rooftop": { name: "Marrakech medina", coords: [31.626, -7.989] },
+  "i-imlil-hikes": { name: "Imlil", coords: [31.137, -7.919] },
+  "i-imlil-guides": { name: "Imlil", coords: [31.13, -7.925] },
+  "i-tedli": { name: "Imlil valley", coords: [31.15, -7.9] },
+  "i-toubkal-guide": { name: "Jbel Toubkal", coords: [31.06, -7.915] },
+  "i-ourika": { name: "Setti Fatma, Ourika Valley", coords: [31.226, -7.676] },
+  "i-ouzoud": { name: "Ouzoud Falls", coords: [32.015, -6.719] },
+  "i-cooking-fes": { name: "Fes medina", coords: [34.062, -4.976] },
+  "i-middle-atlas": { name: "Ifrane & Azrou cedar forest", coords: [33.45, -5.13] },
+  "i-volubilis": { name: "Volubilis", coords: [34.073, -5.555] },
+  "i-hassan-ii": { name: "Hassan II Mosque", coords: [33.608, -7.633] },
+  "i-essaouira": { name: "Essaouira medina & port", coords: [31.513, -9.77] },
+  "i-kayak": { name: "Essaouira beach", coords: [31.505, -9.765] },
+  "i-argan": { name: "Argan co-op, Essaouira countryside", coords: [31.53, -9.55] },
+  "i-sidi-kaouki": { name: "Sidi Kaouki", coords: [31.353, -9.796] },
+  "i-es-3day": { name: "Imlil valley", coords: [31.12, -7.94] },
+  "i-imlil-ourika-trek": { name: "Tacheddirt to Setti Fatma", coords: [31.17, -7.8] },
+  "i-tr-3day": { name: "Imlil area", coords: [31.145, -7.93] },
+  "i-tna-toubkal": { name: "Toubkal Refuge", coords: [31.08, -7.92] },
+  "i-hammam-couples": { name: "Marrakech kasbah", coords: [31.618, -7.988] },
+  "i-starry-essaouira": { name: "Essaouira", coords: [31.51, -9.76] },
+};

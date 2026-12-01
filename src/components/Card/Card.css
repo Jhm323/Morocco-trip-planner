@@ -1,0 +1,12 @@
+.card {
+  margin-bottom: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-card);
+  box-shadow: var(--shadow);
+}
+
+.card--muted {
+  opacity: 0.65;
+}

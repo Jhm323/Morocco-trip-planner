@@ -1,0 +1,42 @@
+.todo-row {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--color-line);
+}
+
+.todo-row:last-child {
+  border-bottom: 0;
+}
+
+.todo-row__main {
+  display: flex;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.todo-row__check {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--color-teal);
+}
+
+.todo-row__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.todo-row__task {
+  font-weight: 600;
+}
+
+.todo-row__meta {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+
+.todo-row--done .todo-row__task {
+  color: var(--color-muted);
+  text-decoration: line-through;
+}

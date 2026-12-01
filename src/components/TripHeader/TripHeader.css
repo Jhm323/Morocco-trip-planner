@@ -1,0 +1,34 @@
+.trip-header {
+  padding: 28px 20px 20px;
+  background: linear-gradient(135deg, var(--color-terracotta), #8f3a24);
+  color: #fff;
+}
+
+.trip-header__eyebrow {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+
+.trip-header__title {
+  margin: 4px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.9rem;
+}
+
+.trip-header__meta {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.trip-header__countdown {
+  display: inline-block;
+  margin: 12px 0 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--color-saffron);
+  color: var(--color-ink);
+  font-weight: 700;
+}

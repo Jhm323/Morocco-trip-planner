@@ -1,0 +1,76 @@
+.idea-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.idea-card__body {
+  flex: 1;
+  min-width: 0;
+}
+
+.idea-card__place {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: #d5ece9;
+  color: var(--color-teal);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.idea-card__title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.idea-card__note {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.idea-card__link {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+}
+
+.idea-card__match {
+  margin: 6px 0 0;
+  color: var(--color-terracotta);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.idea-card__remove {
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.idea-card__votes {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.idea-card__vote {
+  padding: 4px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.idea-card__vote--active {
+  border-color: var(--color-terracotta);
+  background: #f8dfd6;
+  color: var(--color-terracotta);
+  font-weight: 600;
+}

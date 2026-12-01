@@ -1,0 +1,38 @@
+.region-guide__title {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.4rem;
+}
+
+.region-guide__tagline {
+  margin: 2px 0 10px;
+  color: var(--color-teal);
+  font-weight: 600;
+}
+
+.region-guide__about {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.region-guide__heading {
+  margin: 14px 0 4px;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.region-guide__tips {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.5;
+}
+
+.region-guide__ideas {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--color-line);
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}

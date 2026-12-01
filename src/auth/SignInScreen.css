@@ -1,0 +1,75 @@
+.sign-in {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 64px 24px;
+}
+
+.sign-in__eyebrow {
+  margin: 0;
+  color: var(--color-terracotta);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.sign-in__title {
+  margin: 4px 0 28px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+}
+
+.sign-in__form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sign-in__label {
+  font-weight: 600;
+}
+
+.sign-in__field {
+  padding: 12px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.sign-in__submit {
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-teal);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sign-in__submit:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.sign-in__message {
+  line-height: 1.5;
+}
+
+.sign-in__error {
+  margin: 0;
+  color: var(--color-terracotta);
+}
+
+.sign-in__link {
+  align-self: center;
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.sign-in__link:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

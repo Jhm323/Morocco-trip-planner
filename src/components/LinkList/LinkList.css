@@ -1,0 +1,16 @@
+.link-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list__item {
+  padding: 6px 0;
+}
+
+.link-list__note {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}

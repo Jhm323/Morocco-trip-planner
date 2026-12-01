@@ -1,0 +1,28 @@
+.day-activities {
+  margin-top: 10px;
+}
+
+.day-activities__label {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.day-activities__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.day-activities__item {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f8dfd6;
+  color: var(--color-terracotta);
+  font-size: 0.85rem;
+  font-weight: 600;
+}

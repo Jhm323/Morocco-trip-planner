@@ -1,0 +1,28 @@
+.loading-screen {
+  display: grid;
+  min-height: 60vh;
+  place-items: center;
+  padding: 24px;
+}
+
+.loading-screen__message {
+  max-width: 320px;
+  color: var(--color-muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.loading-screen__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.loading-screen__sign-out {
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}

@@ -1,0 +1,62 @@
+.activity-timeline__heading {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.activity-timeline__empty {
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.45;
+}
+
+.activity-timeline__day {
+  padding: 8px 0;
+  border-top: 1px dashed var(--color-line);
+}
+
+.activity-timeline__day-label {
+  margin: 0 0 6px;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.activity-timeline__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity-timeline__row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+}
+
+.activity-timeline__order {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-terracotta);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.activity-timeline__title {
+  flex: 1;
+}
+
+.activity-timeline__pin {
+  padding: 2px 10px;
+  border: 1px solid var(--color-terracotta);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--color-terracotta);
+  font-size: 0.8rem;
+  cursor: pointer;
+}

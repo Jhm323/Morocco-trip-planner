@@ -1,0 +1,10 @@
+.external-link {
+  color: var(--color-terracotta);
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.external-link:hover {
+  text-decoration: underline;
+}

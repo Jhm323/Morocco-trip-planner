@@ -1,0 +1,48 @@
+.sync-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: #fff4e6;
+  font-size: 0.8rem;
+}
+
+.sync-status__pill {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.sync-status__pill--synced {
+  background: #d5ece9;
+  color: var(--color-teal);
+}
+
+.sync-status__pill--connecting,
+.sync-status__pill--saving {
+  background: #fbe6c4;
+  color: #8a5a10;
+}
+
+.sync-status__pill--offline,
+.sync-status__pill--error {
+  background: #f8dfd6;
+  color: var(--color-terracotta);
+}
+
+.sync-status__email {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--color-muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sync-status__action {
+  border: 0;
+  background: none;
+  color: var(--color-muted);
+  text-decoration: underline;
+  cursor: pointer;
+}

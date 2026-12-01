@@ -1,0 +1,30 @@
+.budget-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.budget-summary__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border-radius: var(--radius);
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+}
+
+.budget-summary__label {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+
+.budget-summary__value {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.budget-summary__value--over {
+  color: var(--color-terracotta);
+}

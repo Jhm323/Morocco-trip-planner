@@ -1,0 +1,24 @@
+/* Leaflet divIcon classes; applied to markers created in pinIcons.ts. */
+.map-pin {
+  display: grid;
+  place-items: center;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 30%);
+}
+
+.map-pin--dot {
+  background: var(--color-saffron);
+}
+
+.map-pin--numbered {
+  background: var(--color-terracotta);
+  outline: 2px solid var(--color-saffron);
+}
+
+.map-pin__label {
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1;
+}

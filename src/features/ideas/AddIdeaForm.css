@@ -1,0 +1,44 @@
+.add-idea {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.add-idea__row {
+  display: flex;
+  gap: 8px;
+}
+
+.add-idea__field {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.add-idea__field--place {
+  flex: none;
+  width: 120px;
+}
+
+.add-idea__field--invalid {
+  border-color: var(--color-terracotta);
+}
+
+.add-idea__submit {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-teal);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-idea__submit:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

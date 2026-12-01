@@ -1,0 +1,29 @@
+:root {
+  --color-sand: #f7efe3;
+  --color-card: #fffaf3;
+  --color-ink: #2b2320;
+  --color-muted: #7a6a5f;
+  --color-terracotta: #c0583a;
+  --color-saffron: #e0a43a;
+  --color-teal: #1f6f6b;
+  --color-line: #e8dccb;
+  --radius: 14px;
+  --shadow: 0 1px 3px rgb(43 35 32 / 8%);
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  color: var(--color-ink);
+  background: var(--color-sand);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}

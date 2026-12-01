@@ -1,0 +1,20 @@
+.amount-input {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border: 1px solid var(--color-line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.amount-input__symbol {
+  color: var(--color-muted);
+}
+
+.amount-input__field {
+  width: 70px;
+  border: 0;
+  background: none;
+  text-align: right;
+  outline: none;
+}
