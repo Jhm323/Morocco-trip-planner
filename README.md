@@ -1,6 +1,6 @@
-# Morocco Trip Planner
+# Destination Trip Planner
 
-A mobile-first planner for two people planning a trip together, set up with a
+A mobile-first planner for two people planning a trip together, set up with mock data for a
 15-day Morocco itinerary (Marrakech, the High Atlas, Fes and Casablanca, with an
 optional Essaouira add-on). Both travelers sign in, and changes sync live between
 phones, including edits made offline.
